@@ -1,0 +1,22 @@
+# Python
+**/venv/
+**/__pycache__/
+**/*.pyc
+**/.Python
+
+# Node
+**/node_modules/
+**/.expo/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Büyük model dosyaları (isteğe bağlı - push sorunu yaşarsanız bu satırları kullanın)
+# recycleye_model/run/weights/*.pt
+# recycleye_model/run/weights/*.onnx
+# recycleye_model/run/weights/best_saved_model/
