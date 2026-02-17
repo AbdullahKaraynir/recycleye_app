@@ -1,4 +1,4 @@
-# 🌿 RecycleEye - Akıllı Atık Sınıflandırma Uygulaması
+#  RecycleEye - Akıllı Atık Sınıflandırma Uygulaması
 
 <p align="center">
   <strong>YOLOv8 + ONNX Runtime tabanlı gerçek zamanlı atık tespit uygulaması</strong>
@@ -6,7 +6,7 @@
 
 ---
 
-## 🎯 Proje Hakkında
+##  Proje Hakkında
 
 RecycleEye, YOLOv8 derin öğrenme modeli kullanarak atık türlerini otomatik olarak sınıflandıran bir mobil uygulamadır. ONNX Runtime ile optimize edilmiş inference sayesinde hızlı ve verimli çalışır.
 
@@ -22,11 +22,11 @@ RecycleEye, YOLOv8 derin öğrenme modeli kullanarak atık türlerini otomatik o
 
 ---
 
-## 📁 Proje Yapısı
+##  Proje Yapısı
 
 ```
 .
-├── recycleye_app/              # 📱 Ana Uygulama
+├── recycleye_app/              #  Ana Uygulama
 │   ├── backend/                # FastAPI Backend
 │   │   ├── main.py            # PyTorch backend (yedek)
 │   │   └── main_onnx.py       # ONNX Runtime backend (aktif)
@@ -35,7 +35,7 @@ RecycleEye, YOLOv8 derin öğrenme modeli kullanarak atık türlerini otomatik o
 │   │   ├── app.json           # Expo yapılandırması
 │   │   └── package.json       # Node.js bağımlılıkları
 │
-├── recycleye_model/            # 🧠 Model Dosyaları
+├── recycleye_model/            #  Model Dosyaları
 │   └── run/
 │       ├── weights/
 │       │   ├── best.onnx      # ONNX modeli (aktif)
@@ -44,7 +44,7 @@ RecycleEye, YOLOv8 derin öğrenme modeli kullanarak atık türlerini otomatik o
 │       ├── args.yaml          # Eğitim parametreleri
 │       └── results.csv        # Eğitim sonuçları
 │
-├── sunum/                      # 📊 Sunum ve Grafikler
+├── sunum/                      #  Sunum ve Grafikler
 │   ├── images/
 │   └── recycleye_sunum.pptx
 │
@@ -108,18 +108,18 @@ curl http://localhost:8000/health
 
 ---
 
-## 📱 Mobil Uygulama Özellikleri
+##  Mobil Uygulama Özellikleri
 
-- 📷 **Gerçek Zamanlı Tespit:** Kamera açıkken sürekli tarama
-- 🖼️ **Galeri Desteği:** Mevcut fotoğraflardan seçim
-- 🎯 **Tam Çerçeve Bounding Box:** Tespit edilen nesneler
-- 📊 **Güven Skoru:** Her tespit için % değeri
-- 🎨 **Renk Kodlaması:** Her sınıf için farklı renk
-- ⚡ **Hızlı Inference:** ONNX + CoreML optimizasyonu
+-  **Gerçek Zamanlı Tespit:** Kamera açıkken sürekli tarama
+-  **Galeri Desteği:** Mevcut fotoğraflardan seçim
+-  **Tam Çerçeve Bounding Box:** Tespit edilen nesneler
+-  **Güven Skoru:** Her tespit için % değeri
+-  **Renk Kodlaması:** Her sınıf için farklı renk
+-  **Hızlı Inference:** ONNX + CoreML optimizasyonu
 
 ---
 
-## 🛠️ Teknik Detaylar
+##  Teknik Detaylar
 
 ### Backend
 
@@ -177,7 +177,6 @@ expo-linear-gradient
 
 ## 🎓 Proje Bilgileri
 
-- **Ders:** YAM435 Makine Görmesi
 - **Model:** YOLOv8 (Ultralytics)
 - **Dataset:** Roboflow (RecycleEye)
 - **Tarih:** Aralık 2025
